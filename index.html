@@ -1,0 +1,39 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام إدارة درجات الطلاب</title>
+   
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>نظام إدارة درجات الطلاب</h1>
+        <div class="input-group">
+            <label for="fullScore">الدرجة الكاملة:</label>
+            <div class="input-with-arrows">
+                <button type="button" class="arrow up" onclick="changeValue('fullScore', 1)">▲</button>
+                <input type="number" id="fullScore" value="100" min="1" max="1000">
+                <button type="button" class="arrow down" onclick="changeValue('fullScore', -1)">▼</button>
+            </div>
+        </div>
+        <div class="input-group">
+            <label for="numStudents">عدد الطلاب:</label>
+            <div class="input-with-arrows">
+                <button type="button" class="arrow up" onclick="changeValue('numStudents', 1)">▲</button>
+                <input type="number" id="numStudents" value="10" min="1" max="100">
+                <button type="button" class="arrow down" onclick="changeValue('numStudents', -1)">▼</button>
+            </div>
+        </div>
+        <button class="start-btn" onclick="startProcess()">ابدأ</button>
+    </div>
+    <footer class="copyright">  <!-- إضافة هنا -->
+        © 2025 Amer Developer - جميع الحقوق محفوظة.
+
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>
